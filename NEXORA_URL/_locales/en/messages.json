@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "Remove common tracking parameters from links."
+  },
+  "ui_remove_common_tracking_parameters_from_links": {
+    "message": "Remove common tracking parameters from links."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_original_link": {
+    "message": "Original link"
+  },
+  "ui_use_current_tab": {
+    "message": "Use current tab"
+  },
+  "ui_clean_link": {
+    "message": "Clean link"
+  },
+  "ui_also_remove_fragment": {
+    "message": "Also remove fragment (#)"
+  },
+  "ui_only_known_tracking_parameters_are_removed_check_links_before_sharing": {
+    "message": "Only known tracking parameters are removed. Check links before sharing."
+  },
+  "ui_cleaned_link": {
+    "message": "Cleaned link"
+  },
+  "ui_copy_link": {
+    "message": "Copy link"
+  },
+  "ui_open_in_new_tab": {
+    "message": "Open in new tab"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

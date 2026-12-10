@@ -1,0 +1,50 @@
+{
+  "productDescription": {
+    "message": "Write and organize local notes."
+  },
+  "ui_write_and_organize_local_notes": {
+    "message": "Write and organize local notes."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_note_title": {
+    "message": "Note title"
+  },
+  "ui_note_body": {
+    "message": "Note body"
+  },
+  "ui_write_a_note": {
+    "message": "Write a note…"
+  },
+  "ui_save_note": {
+    "message": "Save note"
+  },
+  "ui_new_note": {
+    "message": "New note"
+  },
+  "ui_search_notes": {
+    "message": "Search notes"
+  },
+  "ui_export_json": {
+    "message": "Export JSON"
+  },
+  "ui_clear_search": {
+    "message": "Clear search"
+  },
+  "ui_import_json_backup": {
+    "message": "Import JSON backup"
+  },
+  "ui_merge_backup": {
+    "message": "Merge backup"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

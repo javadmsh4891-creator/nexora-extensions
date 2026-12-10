@@ -1,0 +1,41 @@
+{
+  "productDescription": {
+    "message": "Adjust the current page for night viewing."
+  },
+  "ui_adjust_the_current_page_for_night_viewing": {
+    "message": "Adjust the current page for night viewing."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_night_viewing": {
+    "message": "Night viewing"
+  },
+  "ui_checking_current_page": {
+    "message": "Checking current page…"
+  },
+  "ui_brightness": {
+    "message": "Brightness"
+  },
+  "ui_warmth": {
+    "message": "Warmth"
+  },
+  "ui_enable_update": {
+    "message": "Enable / Update"
+  },
+  "ui_restore_page": {
+    "message": "Restore page"
+  },
+  "ui_applies_only_to_this_page_until_navigation_or_reload_images_and_videos_are_counter_in": {
+    "message": "Applies only to this page until navigation or reload. Images and videos are counter-inverted where possible; some site layouts may differ."
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "productDescription": {
+    "message": "Search, switch and group open tabs in the current window."
+  },
+  "ui_open_tabs": {
+    "message": "Open tabs"
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_search_tabs": {
+    "message": "Search tabs"
+  },
+  "ui_search_title_or_url": {
+    "message": "Search title or URL"
+  },
+  "ui_group_results": {
+    "message": "Group results"
+  },
+  "ui_copy_urls": {
+    "message": "Copy URLs"
+  },
+  "ui_sort_tabs": {
+    "message": "Sort tabs"
+  },
+  "ui_title_a_z": {
+    "message": "Title A–Z"
+  },
+  "ui_tab_order": {
+    "message": "Tab order"
+  },
+  "ui_refresh": {
+    "message": "Refresh"
+  },
+  "ui_close_exact_duplicates": {
+    "message": "Close exact duplicates"
+  },
+  "ui_export_list": {
+    "message": "Export list"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

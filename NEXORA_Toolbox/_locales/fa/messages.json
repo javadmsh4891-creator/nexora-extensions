@@ -1,0 +1,95 @@
+{
+  "productDescription": {
+    "message": "ابزارهای آفلاین متن، JSON و کدگذاری"
+  },
+  "ui_local_text_json_and_encoding_utilities": {
+    "message": "ابزارهای آفلاین متن، JSON و کدگذاری"
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_operation": {
+    "message": "عملیات"
+  },
+  "ui_format_json": {
+    "message": "قالب‌بندی JSON"
+  },
+  "ui_minify_json": {
+    "message": "فشرده‌سازی JSON"
+  },
+  "ui_uppercase": {
+    "message": "حروف بزرگ لاتین"
+  },
+  "ui_lowercase": {
+    "message": "حروف کوچک لاتین"
+  },
+  "ui_unique_lines": {
+    "message": "حذف سطرهای تکراری"
+  },
+  "ui_sort_lines": {
+    "message": "مرتب‌سازی سطرها"
+  },
+  "ui_url_encode": {
+    "message": "کدگذاری نشانی"
+  },
+  "ui_url_decode": {
+    "message": "رمزگشایی نشانی"
+  },
+  "ui_base64_encode_utf_8": {
+    "message": "کدگذاری Base64 از UTF-8"
+  },
+  "ui_base64_decode_utf_8": {
+    "message": "بازیابی UTF-8 از Base64"
+  },
+  "ui_trim_each_line": {
+    "message": "حذف فاصلهٔ ابتدا و انتهای سطرها"
+  },
+  "ui_remove_empty_lines": {
+    "message": "حذف سطرهای خالی"
+  },
+  "ui_reverse_characters": {
+    "message": "معکوس کردن ترتیب نویسه‌ها"
+  },
+  "ui_number_lines": {
+    "message": "شماره‌گذاری سطرها"
+  },
+  "ui_escape_html": {
+    "message": "تبدیل نشانه‌های ویژهٔ HTML"
+  },
+  "ui_normalize_persian_digits_to_ascii": {
+    "message": "تبدیل ارقام فارسی به لاتین"
+  },
+  "ui_input_text": {
+    "message": "متن ورودی"
+  },
+  "ui_input": {
+    "message": "ورودی"
+  },
+  "ui_convert": {
+    "message": "تبدیل"
+  },
+  "ui_output_input": {
+    "message": "انتقال خروجی به ورودی"
+  },
+  "ui_result": {
+    "message": "نتیجه"
+  },
+  "ui_copy_result": {
+    "message": "کپی نتیجه"
+  },
+  "ui_save_txt": {
+    "message": "ذخیرهٔ متن"
+  },
+  "ui_clear": {
+    "message": "پاک کردن"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "name": "NEXORA Bookmarks",
+    "description": "Find, organize and export browser bookmarks.",
+    "icon": "catalog/NEXORA_Bookmarks.svg",
+    "category": "Productivity",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Calc",
+    "description": "Offline calculator with local history.",
+    "icon": "catalog/NEXORA_Calc.svg",
+    "category": "Utilities",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Clean",
+    "description": "Clear selected browser data with confirmation.",
+    "icon": "catalog/NEXORA_Clean.svg",
+    "category": "Utilities",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Colors",
+    "description": "Build palettes and check text contrast.",
+    "icon": "catalog/NEXORA_Colors.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Dark",
+    "description": "Adjust the current page for night viewing.",
+    "icon": "catalog/NEXORA_Dark.svg",
+    "category": "Reading",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Focus",
+    "description": "Toggle a distraction-free reading layout on pages with articles.",
+    "icon": "catalog/NEXORA_Focus.svg",
+    "category": "Reading",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Hub",
+    "description": "Browse the NEXORA extension family.",
+    "icon": "catalog/NEXORA_Hub.svg",
+    "category": "Productivity",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Images",
+    "description": "Inspect and collect image links from the active page.",
+    "icon": "catalog/NEXORA_Images.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Links",
+    "description": "Collect and filter links from the active page.",
+    "icon": "catalog/NEXORA_Links.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Media",
+    "description": "Control video and audio on the current page.",
+    "icon": "catalog/NEXORA_Media.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Notes",
+    "description": "Write and organize local notes.",
+    "icon": "catalog/NEXORA_Notes.svg",
+    "category": "Productivity",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Outline",
+    "description": "Explore headings and jump to sections on a page.",
+    "icon": "catalog/NEXORA_Outline.svg",
+    "category": "Reading",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA PageInfo",
+    "description": "Inspect page metadata and headings locally.",
+    "icon": "catalog/NEXORA_PageInfo.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Password",
+    "description": "Generate random passwords locally without storing them.",
+    "icon": "catalog/NEXORA_Password.svg",
+    "category": "Utilities",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Paste",
+    "description": "Restore copy, cut and paste on selected websites.",
+    "icon": "catalog/NEXORA_Paste.svg",
+    "category": "Other",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA QR",
+    "description": "Generate QR codes offline.",
+    "icon": "catalog/NEXORA_QR.svg",
+    "category": "Utilities",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA RTL",
+    "description": "NEXORA RTL — Persian RTL, local fonts, annotation, reader, screenshots and browser workspace.",
+    "icon": "catalog/NEXORA_RTL.svg",
+    "category": "Reading",
+    "version": "2.0.5"
+  },
+  {
+    "name": "NEXORA Read",
+    "description": "Estimate article reading time and word count locally.",
+    "icon": "catalog/NEXORA_Read.svg",
+    "category": "Reading",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Sessions",
+    "description": "Save and reopen groups of web tabs.",
+    "icon": "catalog/NEXORA_Sessions.svg",
+    "category": "Productivity",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Shot",
+    "description": "Capture the visible area and crop locally.",
+    "icon": "catalog/NEXORA_Shot.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Tables",
+    "description": "Extract visible HTML tables into CSV or TSV.",
+    "icon": "catalog/NEXORA_Tables.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Tabs",
+    "description": "Search, switch and group open tabs in the current window.",
+    "icon": "catalog/NEXORA_Tabs.svg",
+    "category": "Productivity",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Tasks",
+    "description": "Keep a simple local to-do list.",
+    "icon": "catalog/NEXORA_Tasks.svg",
+    "category": "Productivity",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Text",
+    "description": "Count words, characters and reading time locally.",
+    "icon": "catalog/NEXORA_Text.svg",
+    "category": "Reading",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Timer",
+    "description": "Run a local countdown and focus timer.",
+    "icon": "catalog/NEXORA_Timer.svg",
+    "category": "Productivity",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Toolbox",
+    "description": "Local text, JSON and encoding utilities. ",
+    "icon": "catalog/NEXORA_Toolbox.svg",
+    "category": "Utilities",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA URL",
+    "description": "Remove common tracking parameters from links.",
+    "icon": "catalog/NEXORA_URL.svg",
+    "category": "Web tools",
+    "version": "1.8.0"
+  },
+  {
+    "name": "NEXORA Units",
+    "description": "Convert length, mass, temperature, data and time offline.",
+    "icon": "catalog/NEXORA_Units.svg",
+    "category": "Utilities",
+    "version": "1.8.0"
+  }
+]

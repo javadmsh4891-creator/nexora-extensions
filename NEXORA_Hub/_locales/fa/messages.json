@@ -1,0 +1,56 @@
+{
+  "productDescription": {
+    "message": "افزونه‌های نکسورا را مرور کنید."
+  },
+  "ui_browse_the_nexora_extension_family": {
+    "message": "افزونه‌های نکسورا را مرور کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_search_extensions": {
+    "message": "جست‌وجوی افزونه‌ها"
+  },
+  "ui_search_nexora_tools": {
+    "message": "جست‌وجوی ابزارهای نکسورا"
+  },
+  "ui_all_tools": {
+    "message": "همهٔ ابزارها"
+  },
+  "ui_favorites": {
+    "message": "علاقه‌مندی‌ها"
+  },
+  "ui_category": {
+    "message": "دسته"
+  },
+  "ui_all_categories": {
+    "message": "همهٔ دسته‌ها"
+  },
+  "ui_productivity": {
+    "message": "بهره‌وری"
+  },
+  "ui_reading": {
+    "message": "مطالعه"
+  },
+  "ui_web_tools": {
+    "message": "ابزارهای وب"
+  },
+  "ui_utilities": {
+    "message": "ابزارهای کاربردی"
+  },
+  "ui_catalog_only_install_or_open_each_extension_using_your_browser_s_extension_menu": {
+    "message": "برای نصب یا باز کردن هر افزونه از منوی افزونه‌های مرورگر استفاده کنید."
+  },
+  "ui_open_extensions_page": {
+    "message": "باز کردن صفحهٔ افزونه‌ها"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

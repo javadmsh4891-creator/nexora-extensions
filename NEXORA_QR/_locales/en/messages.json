@@ -1,0 +1,83 @@
+{
+  "productDescription": {
+    "message": "Generate QR codes offline."
+  },
+  "ui_generate_qr_codes_offline": {
+    "message": "Generate QR codes offline."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_text_or_url": {
+    "message": "Text or URL"
+  },
+  "ui_enter_a_link_or_text": {
+    "message": "Enter a link or text…"
+  },
+  "ui_png_size": {
+    "message": "PNG size"
+  },
+  "ui_error_correction": {
+    "message": "Error correction"
+  },
+  "ui_low_l": {
+    "message": "Low (L)"
+  },
+  "ui_medium_m": {
+    "message": "Medium (M)"
+  },
+  "ui_quartile_q": {
+    "message": "Quartile (Q)"
+  },
+  "ui_high_h": {
+    "message": "High (H)"
+  },
+  "ui_use_current_url": {
+    "message": "Use current URL"
+  },
+  "ui_generate_qr": {
+    "message": "Generate QR"
+  },
+  "ui_up_to_1_500_utf_8_bytes_data_is_processed_locally": {
+    "message": "Up to 1,500 UTF-8 bytes. Data is processed locally."
+  },
+  "ui_generated_qr_code": {
+    "message": "Generated QR code"
+  },
+  "ui_save_png": {
+    "message": "Save PNG"
+  },
+  "ui_copy_image": {
+    "message": "Copy image"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  },
+  "enterText": {
+    "message": "Enter text or a URL"
+  },
+  "maxBytes": {
+    "message": "Maximum 1,500 UTF-8 bytes"
+  },
+  "maxHigh": {
+    "message": "High correction supports up to 1,273 UTF-8 bytes"
+  },
+  "invalidLevel": {
+    "message": "Unknown correction level"
+  },
+  "invalidSize": {
+    "message": "Unsupported image size"
+  },
+  "created": {
+    "message": "QR generated locally"
+  },
+  "copiedImage": {
+    "message": "Image copied"
+  }
+}

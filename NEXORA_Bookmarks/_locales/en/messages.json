@@ -1,0 +1,35 @@
+{
+  "productDescription": {
+    "message": "Find, organize and export browser bookmarks."
+  },
+  "ui_find_organize_and_export_browser_bookmarks": {
+    "message": "Find, organize and export browser bookmarks."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_search_bookmarks": {
+    "message": "Search bookmarks"
+  },
+  "ui_save_current_page": {
+    "message": "Save current page"
+  },
+  "ui_export_json": {
+    "message": "Export JSON"
+  },
+  "ui_previous": {
+    "message": "Previous"
+  },
+  "ui_next": {
+    "message": "Next"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

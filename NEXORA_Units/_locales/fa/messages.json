@@ -1,0 +1,101 @@
+{
+  "productDescription": {
+    "message": "واحدهای طول، جرم، دما، داده، زمان و کمیت‌های مهندسی را آفلاین تبدیل کنید."
+  },
+  "ui_convert_15_categories_of_units_offline": {
+    "message": "واحدهای ۱۵ دسته را آفلاین تبدیل کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_category": {
+    "message": "دسته"
+  },
+  "ui_value": {
+    "message": "مقدار"
+  },
+  "ui_from": {
+    "message": "از"
+  },
+  "ui_to": {
+    "message": "به"
+  },
+  "ui_swap_units": {
+    "message": "جابه‌جایی واحدها"
+  },
+  "ui_result": {
+    "message": "نتیجه"
+  },
+  "ui_copy_result": {
+    "message": "کپی نتیجه"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  },
+  "category_Length": {
+    "message": "طول"
+  },
+  "category_Mass": {
+    "message": "جرم"
+  },
+  "category_Temperature": {
+    "message": "دما"
+  },
+  "category_Data": {
+    "message": "داده"
+  },
+  "category_Time": {
+    "message": "زمان"
+  },
+  "category_Area": {
+    "message": "مساحت"
+  },
+  "category_Volume": {
+    "message": "حجم"
+  },
+  "category_Speed": {
+    "message": "سرعت"
+  },
+  "category_Pressure": {
+    "message": "فشار"
+  },
+  "category_Power": {
+    "message": "توان"
+  },
+  "category_Frequency": {
+    "message": "فرکانس"
+  },
+  "category_Current": {
+    "message": "جریان"
+  },
+  "category_Voltage": {
+    "message": "ولتاژ"
+  },
+  "category_Resistance": {
+    "message": "مقاومت"
+  },
+  "category_Energy": {
+    "message": "انرژی"
+  },
+  "unit_Celsius": {
+    "message": "سلسیوس"
+  },
+  "unit_Fahrenheit": {
+    "message": "فارنهایت"
+  },
+  "unit_Kelvin": {
+    "message": "کلوین"
+  },
+  "outsideRange": {
+    "message": "خارج از محدوده"
+  },
+  "copied": {
+    "message": "کپی شد."
+  }
+}

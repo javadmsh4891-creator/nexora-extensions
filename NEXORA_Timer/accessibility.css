@@ -1,0 +1,19 @@
+:root {
+  --nx-space: 8px;
+  --nx-radius: 12px;
+  --nx-ring: var(--focus, #0E7CC7);
+}
+:where(button, input, select, textarea, summary, a):focus-visible {
+  outline: 2px solid var(--nx-ring);
+  outline-offset: 3px;
+}
+:where(summary, a) { text-underline-offset: .15em; }
+[dir=rtl] :where(input[type=search],li button) { text-align: start; }
+[dir=rtl] .brand-name { letter-spacing: 1px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  :focus-visible { outline: 2px solid Highlight !important; }
+  button.primary { border: 1px solid ButtonText; }
+}

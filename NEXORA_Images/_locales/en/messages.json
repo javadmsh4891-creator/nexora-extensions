@@ -1,0 +1,38 @@
+{
+  "productDescription": {
+    "message": "Inspect and collect image links from the active page."
+  },
+  "ui_inspect_and_collect_image_links_from_the_active_page": {
+    "message": "Inspect and collect image links from the active page."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_scan_current_page": {
+    "message": "Scan current page"
+  },
+  "ui_minimum_width_px": {
+    "message": "Minimum width (px)"
+  },
+  "ui_filter_images": {
+    "message": "Filter images"
+  },
+  "ui_filter_by_url_or_alt_text": {
+    "message": "Filter by URL or alt text"
+  },
+  "ui_copy_urls": {
+    "message": "Copy URLs"
+  },
+  "ui_export_json": {
+    "message": "Export JSON"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "productDescription": {
+    "message": "صدا و ویدئوی صفحهٔ فعلی را کنترل کنید."
+  },
+  "ui_control_video_and_audio_on_the_current_page": {
+    "message": "صدا و ویدئوی صفحهٔ فعلی را کنترل کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_checking_media": {
+    "message": "در حال شناسایی رسانه‌ها…"
+  },
+  "ui_playback_speed": {
+    "message": "سرعت پخش"
+  },
+  "ui_apply_speed": {
+    "message": "اعمال سرعت"
+  },
+  "ui_refresh": {
+    "message": "تازه‌سازی"
+  },
+  "ui_volume": {
+    "message": "بلندی صدا"
+  },
+  "ui_apply_volume": {
+    "message": "اعمال بلندی صدا"
+  },
+  "ui_mute_unmute": {
+    "message": "قطع یا وصل صدا"
+  },
+  "ui_minus_10_sec": {
+    "message": "۱۰ ثانیه عقب"
+  },
+  "ui_play_pause": {
+    "message": "پخش یا مکث"
+  },
+  "ui_plus_10_sec": {
+    "message": "۱۰ ثانیه جلو"
+  },
+  "ui_controls_top_level_html_media_elements_only_embedded_cross_origin_players_may_not_res": {
+    "message": "این ابزار پخش‌کننده‌های صوتی و تصویری خود صفحه را کنترل می‌کند. پخش‌کنندهٔ تعبیه‌شده از سایت دیگر ممکن است پاسخ ندهد."
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "productDescription": {
+    "message": "Collect and filter links from the active page."
+  },
+  "ui_collect_and_filter_links_from_the_active_page": {
+    "message": "Collect and filter links from the active page."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_scan_page": {
+    "message": "Scan page"
+  },
+  "ui_copy_urls": {
+    "message": "Copy URLs"
+  },
+  "ui_filter_by_url_or_label": {
+    "message": "Filter by URL or label"
+  },
+  "ui_same_origin_only": {
+    "message": "Same origin only"
+  },
+  "ui_export_txt": {
+    "message": "Export TXT"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "productDescription": {
+    "message": "Convert length, mass, temperature, data and time offline."
+  },
+  "ui_convert_15_categories_of_units_offline": {
+    "message": "Convert 15 categories of units offline."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_category": {
+    "message": "Category"
+  },
+  "ui_value": {
+    "message": "Value"
+  },
+  "ui_from": {
+    "message": "From"
+  },
+  "ui_to": {
+    "message": "To"
+  },
+  "ui_swap_units": {
+    "message": "Swap units"
+  },
+  "ui_result": {
+    "message": "Result"
+  },
+  "ui_copy_result": {
+    "message": "Copy result"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  },
+  "category_Length": {
+    "message": "Length"
+  },
+  "category_Mass": {
+    "message": "Mass"
+  },
+  "category_Temperature": {
+    "message": "Temperature"
+  },
+  "category_Data": {
+    "message": "Data"
+  },
+  "category_Time": {
+    "message": "Time"
+  },
+  "category_Area": {
+    "message": "Area"
+  },
+  "category_Volume": {
+    "message": "Volume"
+  },
+  "category_Speed": {
+    "message": "Speed"
+  },
+  "category_Pressure": {
+    "message": "Pressure"
+  },
+  "category_Power": {
+    "message": "Power"
+  },
+  "category_Frequency": {
+    "message": "Frequency"
+  },
+  "category_Current": {
+    "message": "Current"
+  },
+  "category_Voltage": {
+    "message": "Voltage"
+  },
+  "category_Resistance": {
+    "message": "Resistance"
+  },
+  "category_Energy": {
+    "message": "Energy"
+  },
+  "unit_Celsius": {
+    "message": "Celsius"
+  },
+  "unit_Fahrenheit": {
+    "message": "Fahrenheit"
+  },
+  "unit_Kelvin": {
+    "message": "Kelvin"
+  },
+  "outsideRange": {
+    "message": "Out of range"
+  },
+  "copied": {
+    "message": "Copied"
+  }
+}

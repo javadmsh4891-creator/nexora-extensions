@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "NEXORA Read",
+  "version": "1.8.0",
+  "description": "__MSG_productDescription__",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "NEXORA Read",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "short_name": "NEXORA Read",
+  "default_locale": "en"
+}

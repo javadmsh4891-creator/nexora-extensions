@@ -1,0 +1,5 @@
+28 manifest checks (all settings except version preserved); 75 JavaScript syntax checks; 31 HTML resource/ID checks; original product logo SVGs unchanged.
+132 assertions passed
+No real browser-extension end-to-end testing yet.
+28 popup layouts at 430px, no horizontal overflow in static Chromium rendering.
+Four interactive Chromium tests passed with mock browser APIs (Notes, Tasks, Sessions, Bookmarks).

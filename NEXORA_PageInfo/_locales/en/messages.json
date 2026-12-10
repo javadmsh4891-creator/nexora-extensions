@@ -1,0 +1,38 @@
+{
+  "productDescription": {
+    "message": "Inspect page metadata and headings locally."
+  },
+  "ui_inspect_page_metadata_and_headings_locally": {
+    "message": "Inspect page metadata and headings locally."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_analyze_page": {
+    "message": "Analyze page"
+  },
+  "ui_export_json": {
+    "message": "Export JSON"
+  },
+  "ui_page_information": {
+    "message": "Page information"
+  },
+  "ui_no_scan_yet": {
+    "message": "No scan yet"
+  },
+  "ui_copy_report": {
+    "message": "Copy report"
+  },
+  "ui_heading_outline": {
+    "message": "Heading outline"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

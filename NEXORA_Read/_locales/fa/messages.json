@@ -1,0 +1,41 @@
+{
+  "productDescription": {
+    "message": "زمان مطالعه و تعداد واژه‌های مقاله را روی دستگاه محاسبه کنید."
+  },
+  "ui_know_how_long_an_article_will_take": {
+    "message": "زمان لازم برای خواندن مقاله را تخمین بزنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_words_min": {
+    "message": "واژه در دقیقه"
+  },
+  "ui_reading_speed": {
+    "message": "سرعت مطالعه"
+  },
+  "ui_measure_selected_text_only": {
+    "message": "فقط متن انتخابی"
+  },
+  "ui_select_measure_to_analyze_the_current_page": {
+    "message": "برای بررسی صفحهٔ فعلی، «محاسبه» را بزنید."
+  },
+  "ui_measure": {
+    "message": "محاسبه"
+  },
+  "ui_remove_badge": {
+    "message": "برداشتن نشان"
+  },
+  "ui_copy_statistics": {
+    "message": "کپی آمار"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

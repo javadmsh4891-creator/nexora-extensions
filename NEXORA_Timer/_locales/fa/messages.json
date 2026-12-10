@@ -1,0 +1,47 @@
+{
+  "productDescription": {
+    "message": "برای تمرکز یا استراحت، شمارش معکوس تنظیم کنید."
+  },
+  "ui_run_a_local_countdown_and_focus_timer": {
+    "message": "برای تمرکز یا استراحت، شمارش معکوس تنظیم کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_ready": {
+    "message": "آماده"
+  },
+  "ui_minutes": {
+    "message": "دقیقه"
+  },
+  "ui_start": {
+    "message": "شروع"
+  },
+  "ui_pause": {
+    "message": "مکث"
+  },
+  "ui_reset": {
+    "message": "بازنشانی"
+  },
+  "ui_5_min": {
+    "message": "۵ دقیقه"
+  },
+  "ui_25_min": {
+    "message": "۲۵ دقیقه"
+  },
+  "ui_50_min": {
+    "message": "۵۰ دقیقه"
+  },
+  "ui_timer_runs_even_when_the_popup_is_closed_completion_uses_a_browser_notification": {
+    "message": "با بستن پنجره، زمان‌سنج ادامه می‌دهد و در پایان از طریق مرورگر اعلان می‌دهد."
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

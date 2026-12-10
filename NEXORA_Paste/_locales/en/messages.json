@@ -1,0 +1,50 @@
+{
+  "productDescription": {
+    "message": "Restore copy, cut and paste on selected websites."
+  },
+  "ui_clipboard_freedom_on_your_terms": {
+    "message": "Clipboard freedom, on your terms"
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_current_site": {
+    "message": "Current site"
+  },
+  "ui_enable_on_this_site": {
+    "message": "Enable on this site"
+  },
+  "ui_pause_all_rules": {
+    "message": "Pause all rules"
+  },
+  "ui_saved_locally_no_clipboard_contents_are_read": {
+    "message": "Saved locally. No clipboard contents are read."
+  },
+  "ui_site_rules": {
+    "message": "Site rules"
+  },
+  "ui_add_a_valid_regular_expression_or_remove_saved_rules": {
+    "message": "Add a valid regular expression or remove saved rules."
+  },
+  "ui_add": {
+    "message": "Add"
+  },
+  "ui_search_rules": {
+    "message": "Search rules"
+  },
+  "ui_export_rules": {
+    "message": "Export rules"
+  },
+  "ui_import_rules": {
+    "message": "Import rules"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "productDescription": {
+    "message": "Browse the NEXORA extension family."
+  },
+  "ui_browse_the_nexora_extension_family": {
+    "message": "Browse the NEXORA extension family."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_search_extensions": {
+    "message": "Search extensions"
+  },
+  "ui_search_nexora_tools": {
+    "message": "Search NEXORA tools"
+  },
+  "ui_all_tools": {
+    "message": "All tools"
+  },
+  "ui_favorites": {
+    "message": "Favorites"
+  },
+  "ui_category": {
+    "message": "Category"
+  },
+  "ui_all_categories": {
+    "message": "All categories"
+  },
+  "ui_productivity": {
+    "message": "Productivity"
+  },
+  "ui_reading": {
+    "message": "Reading"
+  },
+  "ui_web_tools": {
+    "message": "Web tools"
+  },
+  "ui_utilities": {
+    "message": "Utilities"
+  },
+  "ui_catalog_only_install_or_open_each_extension_using_your_browser_s_extension_menu": {
+    "message": "Catalog only. Install or open each extension using your browser's extension menu."
+  },
+  "ui_open_extensions_page": {
+    "message": "Open extensions page"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

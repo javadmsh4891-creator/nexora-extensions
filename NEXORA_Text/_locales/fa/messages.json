@@ -1,0 +1,38 @@
+{
+  "productDescription": {
+    "message": "تعداد واژه‌ها و نویسه‌ها و زمان مطالعه را محاسبه کنید."
+  },
+  "ui_count_words_characters_and_reading_time_locally": {
+    "message": "تعداد واژه‌ها و نویسه‌ها و زمان مطالعه را محاسبه کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_text": {
+    "message": "متن"
+  },
+  "ui_paste_or_type_text": {
+    "message": "متن را وارد کنید یا بچسبانید"
+  },
+  "ui_selected_text": {
+    "message": "متن انتخاب‌شده"
+  },
+  "ui_clear": {
+    "message": "پاک کردن"
+  },
+  "ui_reading_speed_words_min": {
+    "message": "سرعت مطالعه (واژه در دقیقه)"
+  },
+  "ui_copy_statistics": {
+    "message": "کپی آمار"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

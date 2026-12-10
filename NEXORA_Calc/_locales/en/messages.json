@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "Offline calculator with local history."
+  },
+  "ui_offline_calculator_with_local_history": {
+    "message": "Offline calculator with local history."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_expression": {
+    "message": "Expression"
+  },
+  "ui_calculate": {
+    "message": "Calculate"
+  },
+  "ui_copy_result": {
+    "message": "Copy result"
+  },
+  "ui_scientific_functions": {
+    "message": "Scientific functions"
+  },
+  "ui_use_for_powers_and_to_divide_by_100_angles_use_radians": {
+    "message": "Use ^ for powers and % to divide by 100. Angles use radians."
+  },
+  "ui_clear_expression": {
+    "message": "Clear expression"
+  },
+  "ui_history": {
+    "message": "History"
+  },
+  "ui_clear_history": {
+    "message": "Clear history"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "productDescription": {
+    "message": "سرفصل‌ها را ببینید و به بخش دلخواه صفحه بروید."
+  },
+  "ui_explore_headings_and_jump_to_sections_on_a_page": {
+    "message": "سرفصل‌ها را ببینید و به بخش دلخواه صفحه بروید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_scan_headings": {
+    "message": "یافتن سرفصل‌ها"
+  },
+  "ui_copy_outline": {
+    "message": "کپی فهرست"
+  },
+  "ui_filter_headings": {
+    "message": "فیلتر سرفصل‌ها"
+  },
+  "ui_find_heading": {
+    "message": "جست‌وجوی سرفصل"
+  },
+  "ui_works_on_regular_web_pages_click_a_heading_to_scroll_to_it": {
+    "message": "در صفحه‌های وب، سرفصل دلخواه را انتخاب کنید تا به همان بخش بروید."
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

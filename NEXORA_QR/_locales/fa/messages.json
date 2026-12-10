@@ -1,0 +1,83 @@
+{
+  "productDescription": {
+    "message": "کد QR را آفلاین بسازید."
+  },
+  "ui_generate_qr_codes_offline": {
+    "message": "کد QR را آفلاین بسازید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_text_or_url": {
+    "message": "متن یا نشانی"
+  },
+  "ui_enter_a_link_or_text": {
+    "message": "پیوند یا متن را وارد کنید…"
+  },
+  "ui_png_size": {
+    "message": "اندازهٔ PNG"
+  },
+  "ui_error_correction": {
+    "message": "تصحیح خطا"
+  },
+  "ui_low_l": {
+    "message": "کم (L)"
+  },
+  "ui_medium_m": {
+    "message": "متوسط (M)"
+  },
+  "ui_quartile_q": {
+    "message": "بالا (Q)"
+  },
+  "ui_high_h": {
+    "message": "حداکثر (H)"
+  },
+  "ui_use_current_url": {
+    "message": "نشانی صفحهٔ فعلی"
+  },
+  "ui_generate_qr": {
+    "message": "ساخت کد QR"
+  },
+  "ui_up_to_1_500_utf_8_bytes_data_is_processed_locally": {
+    "message": "حداکثر ۱۵۰۰ بایت UTF-8. پردازش روی دستگاه انجام می‌شود."
+  },
+  "ui_generated_qr_code": {
+    "message": "کد QR ساخته‌شده"
+  },
+  "ui_save_png": {
+    "message": "ذخیرهٔ PNG"
+  },
+  "ui_copy_image": {
+    "message": "کپی تصویر"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  },
+  "enterText": {
+    "message": "متن یا نشانی وارد کنید."
+  },
+  "maxBytes": {
+    "message": "متن باید حداکثر ۱۵۰۰ بایت UTF-8 باشد."
+  },
+  "maxHigh": {
+    "message": "در سطح H حداکثر ۱۲۷۳ بایت UTF-8 مجاز است."
+  },
+  "invalidLevel": {
+    "message": "سطح تصحیح خطا معتبر نیست."
+  },
+  "invalidSize": {
+    "message": "اندازهٔ تصویر پشتیبانی نمی‌شود."
+  },
+  "created": {
+    "message": "کد QR روی دستگاه ساخته شد."
+  },
+  "copiedImage": {
+    "message": "تصویر کپی شد."
+  }
+}

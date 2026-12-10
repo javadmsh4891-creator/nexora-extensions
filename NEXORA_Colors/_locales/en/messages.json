@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "Build palettes and check text contrast."
+  },
+  "ui_build_palettes_and_check_text_contrast": {
+    "message": "Build palettes and check text contrast."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_foreground": {
+    "message": "Foreground"
+  },
+  "ui_background": {
+    "message": "Background"
+  },
+  "ui_sample_text": {
+    "message": "Sample text"
+  },
+  "ui_pick_screen_color": {
+    "message": "Pick screen color"
+  },
+  "ui_save_color": {
+    "message": "Save color"
+  },
+  "ui_copy_hex": {
+    "message": "Copy HEX"
+  },
+  "ui_copy_rgb": {
+    "message": "Copy RGB"
+  },
+  "ui_export_palette_json": {
+    "message": "Export palette JSON"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

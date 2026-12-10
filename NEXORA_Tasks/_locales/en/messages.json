@@ -1,0 +1,68 @@
+{
+  "productDescription": {
+    "message": "Keep a simple local to-do list."
+  },
+  "ui_keep_a_simple_local_to_do_list": {
+    "message": "Keep a simple local to-do list."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_add_a_task": {
+    "message": "Add a task"
+  },
+  "ui_add": {
+    "message": "Add"
+  },
+  "ui_priority": {
+    "message": "Priority"
+  },
+  "ui_normal": {
+    "message": "Normal"
+  },
+  "ui_high": {
+    "message": "High"
+  },
+  "ui_low": {
+    "message": "Low"
+  },
+  "ui_due_date_optional": {
+    "message": "Due date (optional)"
+  },
+  "ui_cancel_edit": {
+    "message": "Cancel edit"
+  },
+  "ui_search_tasks": {
+    "message": "Search tasks"
+  },
+  "ui_all_tasks": {
+    "message": "All tasks"
+  },
+  "ui_open": {
+    "message": "Open"
+  },
+  "ui_done": {
+    "message": "Done"
+  },
+  "ui_clear_completed": {
+    "message": "Clear completed"
+  },
+  "ui_import_json_backup": {
+    "message": "Import JSON backup"
+  },
+  "ui_merge_backup": {
+    "message": "Merge backup"
+  },
+  "ui_export_backup": {
+    "message": "Export backup"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

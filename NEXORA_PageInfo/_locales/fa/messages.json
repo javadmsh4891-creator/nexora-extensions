@@ -1,0 +1,38 @@
+{
+  "productDescription": {
+    "message": "فراداده و سرفصل‌های صفحه را روی همین دستگاه بررسی کنید."
+  },
+  "ui_inspect_page_metadata_and_headings_locally": {
+    "message": "فراداده و سرفصل‌های صفحه را روی همین دستگاه بررسی کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_analyze_page": {
+    "message": "تحلیل صفحه"
+  },
+  "ui_export_json": {
+    "message": "خروجی JSON"
+  },
+  "ui_page_information": {
+    "message": "اطلاعات صفحه"
+  },
+  "ui_no_scan_yet": {
+    "message": "صفحه هنوز بررسی نشده است"
+  },
+  "ui_copy_report": {
+    "message": "کپی گزارش"
+  },
+  "ui_heading_outline": {
+    "message": "فهرست سرفصل‌ها"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

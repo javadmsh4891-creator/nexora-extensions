@@ -1,0 +1,71 @@
+{
+  "productDescription": {
+    "message": "Clear selected browser data with confirmation."
+  },
+  "ui_clear_selected_browser_data_with_confirmation": {
+    "message": "Clear selected browser data with confirmation."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_time_range": {
+    "message": "Time range"
+  },
+  "ui_last_5_minutes": {
+    "message": "Last 5 minutes"
+  },
+  "ui_last_hour": {
+    "message": "Last hour"
+  },
+  "ui_last_24_hours": {
+    "message": "Last 24 hours"
+  },
+  "ui_last_7_days": {
+    "message": "Last 7 days"
+  },
+  "ui_all_time": {
+    "message": "All time"
+  },
+  "ui_cached_images_and_files": {
+    "message": "Cached images and files"
+  },
+  "ui_browsing_history": {
+    "message": "Browsing history"
+  },
+  "ui_download_history_not_files": {
+    "message": "Download history (not files)"
+  },
+  "ui_browser_wide_not_just_the_current_site_passwords_cookies_and_saved_form_data_are_not_": {
+    "message": "Browser-wide, not just the current site. Passwords, cookies and saved form data are not removed by this tool. Clearing data cannot be undone."
+  },
+  "ui_review_selection": {
+    "message": "Review selection"
+  },
+  "ui_confirm_permanent_removal": {
+    "message": "Confirm permanent removal"
+  },
+  "ui_i_understand_this_cannot_be_undone": {
+    "message": "I understand this cannot be undone."
+  },
+  "ui_cancel": {
+    "message": "Cancel"
+  },
+  "ui_clear_selected_data": {
+    "message": "Clear selected data"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  },
+  "noType": {
+    "message": "Select at least one data type"
+  },
+  "clearedSelection": {
+    "message": "Selected data cleared by browser"
+  }
+}

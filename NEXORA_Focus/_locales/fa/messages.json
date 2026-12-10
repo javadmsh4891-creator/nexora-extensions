@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "نمای مطالعه را در صفحه‌های دارای مقاله فعال کنید."
+  },
+  "ui_make_room_for_the_article": {
+    "message": "نمای مقاله را برای مطالعه تنظیم کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_theme": {
+    "message": "پوسته"
+  },
+  "ui_original_colors": {
+    "message": "رنگ‌های اصلی"
+  },
+  "ui_dark": {
+    "message": "تیره"
+  },
+  "ui_article_width": {
+    "message": "عرض مقاله"
+  },
+  "ui_text_size": {
+    "message": "اندازهٔ متن"
+  },
+  "ui_line_spacing": {
+    "message": "فاصلهٔ سطرها"
+  },
+  "ui_apply_focus": {
+    "message": "فعال کردن نمای مطالعه"
+  },
+  "ui_restore_page": {
+    "message": "بازگرداندن نمای صفحه"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "Capture the visible area and crop locally."
+  },
+  "ui_capture_the_visible_area_and_crop_locally": {
+    "message": "Capture the visible area and crop locally."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_capture_visible_tab": {
+    "message": "Capture visible tab"
+  },
+  "ui_no_capture_yet": {
+    "message": "No capture yet"
+  },
+  "ui_width": {
+    "message": "Width"
+  },
+  "ui_height": {
+    "message": "Height"
+  },
+  "ui_crop_preview": {
+    "message": "Crop preview"
+  },
+  "ui_reset_crop": {
+    "message": "Reset crop"
+  },
+  "ui_save_png": {
+    "message": "Save PNG"
+  },
+  "ui_captures_the_visible_viewport_not_the_entire_scrollable_page_no_upload": {
+    "message": "Captures the visible viewport, not the entire scrollable page. No upload."
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

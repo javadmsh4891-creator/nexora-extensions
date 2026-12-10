@@ -1,0 +1,71 @@
+{
+  "productDescription": {
+    "message": "داده‌های مرورگر را انتخاب کنید و پس از بازبینی پاک کنید."
+  },
+  "ui_clear_selected_browser_data_with_confirmation": {
+    "message": "داده‌های مرورگر را انتخاب کنید و پس از بازبینی پاک کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_time_range": {
+    "message": "بازهٔ زمانی"
+  },
+  "ui_last_5_minutes": {
+    "message": "۵ دقیقهٔ اخیر"
+  },
+  "ui_last_hour": {
+    "message": "یک ساعت اخیر"
+  },
+  "ui_last_24_hours": {
+    "message": "۲۴ ساعت اخیر"
+  },
+  "ui_last_7_days": {
+    "message": "۷ روز اخیر"
+  },
+  "ui_all_time": {
+    "message": "از ابتدا"
+  },
+  "ui_cached_images_and_files": {
+    "message": "تصاویر و فایل‌های حافظهٔ نهان"
+  },
+  "ui_browsing_history": {
+    "message": "تاریخچهٔ مرور"
+  },
+  "ui_download_history_not_files": {
+    "message": "تاریخچهٔ دانلود (فایل‌ها حفظ می‌شوند)"
+  },
+  "ui_browser_wide_not_just_the_current_site_passwords_cookies_and_saved_form_data_are_not_": {
+    "message": "این انتخاب برای همهٔ سایت‌های این پروفایل اعمال می‌شود. گذرواژه‌ها، کوکی‌ها و فرم‌های ذخیره‌شده حفظ می‌شوند. داده‌های پاک‌شده قابل بازیابی نیستند."
+  },
+  "ui_review_selection": {
+    "message": "بازبینی انتخاب‌ها"
+  },
+  "ui_confirm_permanent_removal": {
+    "message": "تأیید حذف دائمی"
+  },
+  "ui_i_understand_this_cannot_be_undone": {
+    "message": "می‌دانم که این حذف قابل بازگشت نیست."
+  },
+  "ui_cancel": {
+    "message": "انصراف"
+  },
+  "ui_clear_selected_data": {
+    "message": "پاک کردن داده‌های انتخابی"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  },
+  "noType": {
+    "message": "حداقل یک نوع داده انتخاب کنید."
+  },
+  "clearedSelection": {
+    "message": "مرورگر داده‌های انتخابی را پاک کرد."
+  }
+}

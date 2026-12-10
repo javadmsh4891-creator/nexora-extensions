@@ -1,0 +1,41 @@
+{
+  "productDescription": {
+    "message": "Estimate article reading time and word count locally."
+  },
+  "ui_know_how_long_an_article_will_take": {
+    "message": "Know how long an article will take."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_words_min": {
+    "message": "words/min"
+  },
+  "ui_reading_speed": {
+    "message": "Reading speed"
+  },
+  "ui_measure_selected_text_only": {
+    "message": "Measure selected text only"
+  },
+  "ui_select_measure_to_analyze_the_current_page": {
+    "message": "Select Measure to analyze the current page."
+  },
+  "ui_measure": {
+    "message": "Measure"
+  },
+  "ui_remove_badge": {
+    "message": "Remove badge"
+  },
+  "ui_copy_statistics": {
+    "message": "Copy statistics"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "productDescription": {
+    "message": "Local text, JSON and encoding utilities."
+  },
+  "ui_local_text_json_and_encoding_utilities": {
+    "message": "Local text, JSON and encoding utilities."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_operation": {
+    "message": "Operation"
+  },
+  "ui_format_json": {
+    "message": "Format JSON"
+  },
+  "ui_minify_json": {
+    "message": "Minify JSON"
+  },
+  "ui_uppercase": {
+    "message": "UPPERCASE"
+  },
+  "ui_lowercase": {
+    "message": "lowercase"
+  },
+  "ui_unique_lines": {
+    "message": "Unique lines"
+  },
+  "ui_sort_lines": {
+    "message": "Sort lines"
+  },
+  "ui_url_encode": {
+    "message": "URL encode"
+  },
+  "ui_url_decode": {
+    "message": "URL decode"
+  },
+  "ui_base64_encode_utf_8": {
+    "message": "Base64 encode (UTF-8)"
+  },
+  "ui_base64_decode_utf_8": {
+    "message": "Base64 decode (UTF-8)"
+  },
+  "ui_trim_each_line": {
+    "message": "Trim each line"
+  },
+  "ui_remove_empty_lines": {
+    "message": "Remove empty lines"
+  },
+  "ui_reverse_characters": {
+    "message": "Reverse characters"
+  },
+  "ui_number_lines": {
+    "message": "Number lines"
+  },
+  "ui_escape_html": {
+    "message": "Escape HTML"
+  },
+  "ui_normalize_persian_digits_to_ascii": {
+    "message": "Normalize Persian digits to ASCII"
+  },
+  "ui_input_text": {
+    "message": "Input text"
+  },
+  "ui_input": {
+    "message": "Input"
+  },
+  "ui_convert": {
+    "message": "Convert"
+  },
+  "ui_output_input": {
+    "message": "Output → input"
+  },
+  "ui_result": {
+    "message": "Result"
+  },
+  "ui_copy_result": {
+    "message": "Copy result"
+  },
+  "ui_save_txt": {
+    "message": "Save TXT"
+  },
+  "ui_clear": {
+    "message": "Clear"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

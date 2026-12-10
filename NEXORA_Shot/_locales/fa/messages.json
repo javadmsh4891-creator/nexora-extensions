@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "از بخش قابل‌مشاهدهٔ صفحه عکس بگیرید و آن را برش دهید."
+  },
+  "ui_capture_the_visible_area_and_crop_locally": {
+    "message": "از بخش قابل‌مشاهدهٔ صفحه عکس بگیرید و آن را برش دهید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_capture_visible_tab": {
+    "message": "عکس از بخش قابل‌مشاهده"
+  },
+  "ui_no_capture_yet": {
+    "message": "هنوز عکسی گرفته نشده است"
+  },
+  "ui_width": {
+    "message": "عرض"
+  },
+  "ui_height": {
+    "message": "ارتفاع"
+  },
+  "ui_crop_preview": {
+    "message": "پیش‌نمایش برش"
+  },
+  "ui_reset_crop": {
+    "message": "بازنشانی برش"
+  },
+  "ui_save_png": {
+    "message": "ذخیرهٔ PNG"
+  },
+  "ui_captures_the_visible_viewport_not_the_entire_scrollable_page_no_upload": {
+    "message": "از بخشی که اکنون می‌بینید عکس گرفته می‌شود. تصویر روی دستگاه می‌ماند."
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

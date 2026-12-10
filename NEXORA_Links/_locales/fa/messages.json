@@ -1,0 +1,35 @@
+{
+  "productDescription": {
+    "message": "پیوندهای صفحهٔ فعلی را استخراج و فیلتر کنید."
+  },
+  "ui_collect_and_filter_links_from_the_active_page": {
+    "message": "پیوندهای صفحهٔ فعلی را استخراج و فیلتر کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_scan_page": {
+    "message": "بررسی صفحه"
+  },
+  "ui_copy_urls": {
+    "message": "کپی نشانی‌ها"
+  },
+  "ui_filter_by_url_or_label": {
+    "message": "فیلتر بر اساس نشانی یا عنوان"
+  },
+  "ui_same_origin_only": {
+    "message": "فقط پیوندهای هم‌مبدأ"
+  },
+  "ui_export_txt": {
+    "message": "خروجی متن"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

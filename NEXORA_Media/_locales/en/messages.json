@@ -1,0 +1,53 @@
+{
+  "productDescription": {
+    "message": "Control video and audio on the current page."
+  },
+  "ui_control_video_and_audio_on_the_current_page": {
+    "message": "Control video and audio on the current page."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_checking_media": {
+    "message": "Checking media…"
+  },
+  "ui_playback_speed": {
+    "message": "Playback speed"
+  },
+  "ui_apply_speed": {
+    "message": "Apply speed"
+  },
+  "ui_refresh": {
+    "message": "Refresh"
+  },
+  "ui_volume": {
+    "message": "Volume"
+  },
+  "ui_apply_volume": {
+    "message": "Apply volume"
+  },
+  "ui_mute_unmute": {
+    "message": "Mute / unmute"
+  },
+  "ui_minus_10_sec": {
+    "message": "−10 sec"
+  },
+  "ui_play_pause": {
+    "message": "Play / pause"
+  },
+  "ui_plus_10_sec": {
+    "message": "+10 sec"
+  },
+  "ui_controls_top_level_html_media_elements_only_embedded_cross_origin_players_may_not_res": {
+    "message": "Controls top-level HTML media elements only. Embedded cross-origin players may not respond."
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

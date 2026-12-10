@@ -1,0 +1,86 @@
+{
+  "productDescription": {
+    "message": "Generate random passwords locally without storing them."
+  },
+  "ui_generate_random_passwords_locally_without_storing_them": {
+    "message": "Generate random passwords locally without storing them."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_password_length": {
+    "message": "Password length"
+  },
+  "ui_uppercase_letters": {
+    "message": "Uppercase letters"
+  },
+  "ui_lowercase_letters": {
+    "message": "Lowercase letters"
+  },
+  "ui_numbers": {
+    "message": "Numbers"
+  },
+  "ui_symbols": {
+    "message": "Symbols"
+  },
+  "ui_exclude_similar_characters_0_o_1_l_i": {
+    "message": "Exclude similar characters (0/O, 1/l/I)"
+  },
+  "ui_generate_password": {
+    "message": "Generate password"
+  },
+  "ui_generated_password": {
+    "message": "Generated password"
+  },
+  "ui_copy": {
+    "message": "Copy"
+  },
+  "ui_clear": {
+    "message": "Clear"
+  },
+  "ui_generated_locally_using_the_browser_s_cryptographic_random_generator_not_saved_use_a_": {
+    "message": "Generated locally using the browser's cryptographic random generator. Not saved. Use a password manager for storage."
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  },
+  "minima": {
+    "message": "Character requirements"
+  },
+  "minDigits": {
+    "message": "Minimum digits"
+  },
+  "minSymbols": {
+    "message": "Minimum symbols"
+  },
+  "badLength": {
+    "message": "Length must be 12–128"
+  },
+  "badMinimum": {
+    "message": "Each enabled minimum must be 1–128"
+  },
+  "tooManyRequired": {
+    "message": "Minimum counts exceed password length"
+  },
+  "noGroup": {
+    "message": "Select at least one character group"
+  },
+  "generatedLocal": {
+    "message": "Password generated on this device"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "cleared": {
+    "message": "Cleared"
+  },
+  "settingsChanged": {
+    "message": "Settings changed. Generate a new password."
+  }
+}

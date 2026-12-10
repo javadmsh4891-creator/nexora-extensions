@@ -1,0 +1,47 @@
+{
+  "productDescription": {
+    "message": "Save and reopen groups of web tabs."
+  },
+  "ui_save_and_reopen_groups_of_web_tabs": {
+    "message": "Save and reopen groups of web tabs."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_session_name": {
+    "message": "Session name"
+  },
+  "ui_save_current_window": {
+    "message": "Save current window"
+  },
+  "ui_only_http_and_https_tabs_are_saved": {
+    "message": "Only HTTP and HTTPS tabs are saved."
+  },
+  "ui_search_sessions": {
+    "message": "Search sessions"
+  },
+  "ui_export_sessions": {
+    "message": "Export sessions"
+  },
+  "ui_import_json_backup": {
+    "message": "Import JSON backup"
+  },
+  "ui_merge_backup": {
+    "message": "Merge backup"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  },
+  "chooseTabs": {
+    "message": "Choose tabs to restore"
+  },
+  "openSelected": {
+    "message": "Open selected tabs"
+  }
+}

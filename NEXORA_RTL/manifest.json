@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "NEXORA RTL",
+  "version": "2.0.5",
+  "description": "__MSG_productDescription__",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "toggle-current-site": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+1"
+      },
+      "description": "Toggle NEXORA RTL on the current website"
+    }
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "NEXORA RTL",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/ui-icons/*.png"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "optional_permissions": [
+    "tabs",
+    "tabGroups"
+  ],
+  "default_locale": "en"
+}

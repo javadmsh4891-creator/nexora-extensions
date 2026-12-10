@@ -1,0 +1,41 @@
+{
+  "productDescription": {
+    "message": "Extract visible HTML tables into CSV or TSV."
+  },
+  "ui_extract_visible_html_tables_into_csv_or_tsv": {
+    "message": "Extract visible HTML tables into CSV or TSV."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_find_tables": {
+    "message": "Find tables"
+  },
+  "ui_output_format": {
+    "message": "Output format"
+  },
+  "ui_table": {
+    "message": "Table"
+  },
+  "ui_extracted_table": {
+    "message": "Extracted table"
+  },
+  "ui_copy_data": {
+    "message": "Copy data"
+  },
+  "ui_download": {
+    "message": "Download"
+  },
+  "ui_reads_up_to_30_visible_tables_1_000_rows_and_50_cells_per_row_merged_cells_are_not_ex": {
+    "message": "Reads up to 30 visible tables, 1,000 rows and 50 cells per row. Merged cells are not expanded. Spreadsheet formula protection is enabled."
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

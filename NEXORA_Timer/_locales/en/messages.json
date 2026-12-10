@@ -1,0 +1,47 @@
+{
+  "productDescription": {
+    "message": "Run a local countdown and focus timer."
+  },
+  "ui_run_a_local_countdown_and_focus_timer": {
+    "message": "Run a local countdown and focus timer."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_ready": {
+    "message": "Ready"
+  },
+  "ui_minutes": {
+    "message": "Minutes"
+  },
+  "ui_start": {
+    "message": "Start"
+  },
+  "ui_pause": {
+    "message": "Pause"
+  },
+  "ui_reset": {
+    "message": "Reset"
+  },
+  "ui_5_min": {
+    "message": "5 min"
+  },
+  "ui_25_min": {
+    "message": "25 min"
+  },
+  "ui_50_min": {
+    "message": "50 min"
+  },
+  "ui_timer_runs_even_when_the_popup_is_closed_completion_uses_a_browser_notification": {
+    "message": "Timer runs even when the popup is closed. Completion uses a browser notification."
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

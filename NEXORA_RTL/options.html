@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>NEXORA RTL · Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <!-- NEXORA RTL custom icon family: consistent rounded strokes, no external assets. -->
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h6m4 0h6M4 12h2m4 0h10M4 18h10m4 0h2"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.1a2.1 2.1 0 0 0 1.5-3.6 1.7 1.7 0 0 1 1.2-2.9H18a3 3 0 0 0 3-3C21 6.8 17 3 12 3Z"/><circle cx="7.5" cy="11" r=".9"/><circle cx="10" cy="7.5" r=".9"/><circle cx="15" cy="8" r=".9"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 12.5-3"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V4h16v3M12 4v16M8 20h8"/><path d="M6 16h4m-2-3v6"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-6.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M7 10h10M7 14h6"/></symbol>
+    <symbol id="i-wand" viewBox="0 0 24 24"><path d="m4 20 11-11M13 5l1-2 1 2 2 1-2 1-1 2-1-2-2-1 2-1ZM19 13l.7-1.3L21 11l-1.3-.7L19 9l-.7 1.3L17 11l1.3.7L19 13ZM6 5l.7-1.3L8 3l-1.3-.7L6 1l-.7 1.3L4 3l1.3.7L6 5Z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.1 1.8-1.7 2.9-2.1-.5a7.8 7.8 0 0 1-1.5.9l-.7 2h-3.2l-.7-2a7.8 7.8 0 0 1-1.5-.9l-2.1.5-1.7-2.9 1.1-1.8a7.6 7.6 0 0 1 0-1.8l-1.1-1.8 1.7-2.9 2.1.5a7.8 7.8 0 0 1 1.5-.9l.7-2h3.2l.7 2a7.8 7.8 0 0 1 1.5.9l2.1-.5 1.7 2.9-1.1 1.8a7.6 7.6 0 0 1 0 1.8Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M6 9h.01M9 9h.01M12 9h.01M15 9h.01M18 9h.01M6 12h.01M9 12h.01M12 12h.01M15 12h.01M18 12h.01M8 15h8"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.4 5.6L19 10l-5.6 1.4L12 17l-1.4-5.6L5 10l5.6-1.4L12 3Z"/><path d="m19 16 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16ZM5 2l.5 1.5L7 4l-1.5.5L5 6l-.5-1.5L3 4l1.5-.5L5 2Z"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M7 12h10M7 9h7M7 15h5"/></symbol>
+    <symbol id="i-align" viewBox="0 0 24 24"><path d="M4 5h16M8 9h12M4 13h16M10 17h10M4 21h16"/><path d="m5 8-2 2 2 2"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M13 13h5M13 16h5"/></symbol>
+    <symbol id="i-panels" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/></symbol>
+    <symbol id="i-file-zip" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M10 3v2m0 2v2m0 2v2m0 2v2m-1 1h2"/></symbol>
+    <symbol id="i-file-font" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M8 17l3-7 3 7M9 15h4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 14h10l1-14M9 7V4h6v3"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5"/><path d="M4 16v4h16v-4"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5"/><path d="M4 18v2h16v-2"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16.5 9"/></symbol>
+    <symbol id="i-globe-lock" viewBox="0 0 24 24"><circle cx="10" cy="11" r="8"/><path d="M2 11h16M10 3a13 13 0 0 1 0 16M10 3a13 13 0 0 0 0 16"/><rect x="15" y="14" width="7" height="7" rx="1.5"/><path d="M17 14v-1a1.5 1.5 0 0 1 3 0v1"/></symbol>
+  </svg>
+  <main class="page">
+    <header class="page-header">
+      <img class="logo-image" src="icons/icon128.png" alt="">
+      <div><span class="nx-brand-name">NEXORA</span><h1>RTL</h1><p>تنظیمات و کتابخانه فونت‌های رایگان</p></div>
+    </header>
+
+    <section class="card">
+      <div class="section-title"><span class="section-icon"><img class="ui-image-icon" src="assets/ui-icons/theme.png" alt="" aria-hidden="true"></span><div><h2>Appearance</h2><p>Choose the look of the extension.</p></div></div>
+      <label class="font-row" for="themeSelect">
+        <span>Extension theme</span>
+        <select id="themeSelect">
+          <option value="midnight">NEXORA Dark</option>
+          <option value="ocean">NEXORA Ocean</option>
+          <option value="forest">NEXORA Slate</option>
+          <option value="sunset">NEXORA Warm</option>
+          <option value="light">NEXORA Light</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="card">
+      <div class="section-title"><span class="section-icon"><img class="ui-image-icon" src="assets/ui-icons/settings.png" alt="" aria-hidden="true"></span><div><h2>General</h2><p>Control how NEXORA RTL works across websites.</p></div></div>
+      <label class="option-row">
+        <span><strong>Enable NEXORA RTL</strong><small>Master switch for all websites</small></span>
+        <input type="checkbox" id="globalToggle">
+      </label>
+      <label class="option-row">
+        <span><strong>Force styles</strong><small>Use !important when applying text alignment</small></span>
+        <input type="checkbox" id="forceToggle">
+      </label>
+      <label class="option-row">
+        <span><strong>Override font</strong><small>Apply the selected font to detected Persian text blocks</small></span>
+        <input type="checkbox" id="fontToggle">
+      </label>
+      <label class="option-row">
+        <span><strong>Text editors</strong><small>Apply fixes inside rich-text editors and message composers</small></span>
+        <input type="checkbox" id="editorToggle">
+      </label>
+      <label class="font-row" for="fontSelect">
+        <span>Font family</span>
+        <select id="fontSelect">
+          <option value="Tahoma, Arial, sans-serif">Default / Tahoma</option>
+          <option value="Arial, sans-serif">Arial</option>
+          <option value="Segoe UI, Tahoma, sans-serif">Segoe UI</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="card font-library-card" dir="rtl">
+      <div class="section-title">
+        <span class="section-icon"><img class="ui-image-icon" src="assets/ui-icons/fonts.png" alt="" aria-hidden="true"></span>
+        <div><h2>کتابخانه فونت‌ها</h2><p>همه فونت‌ها رایگان؛ ذخیره و اجرا فقط روی دستگاه شما</p></div>
+        <span class="font-count-pill" id="fontLibraryCount">۰ فونت</span>
+      </div>
+
+      <div class="font-import-grid">
+        <div class="font-import-box">
+          <strong class="font-import-title"><img class="ui-image-icon" src="assets/ui-icons/zip.png" alt="" aria-hidden="true"> وارد کردن بسته ZIP</strong>
+          <p>فایل ZIP شامل فونت‌های TTF و OTF را مستقیم انتخاب کن؛ نیازی به استخراج دستی نیست.</p>
+          <input id="fontZipInput" type="file" accept=".zip,application/zip">
+          <button id="importZipButton" type="button"><img class="ui-image-icon" src="assets/ui-icons/upload.png" alt="" aria-hidden="true"> افزودن بسته فونت</button>
+        </div>
+        <div class="font-import-box">
+          <strong class="font-import-title"><img class="ui-image-icon" src="assets/ui-icons/font-file.png" alt="" aria-hidden="true"> وارد کردن فایل فونت</strong>
+          <p>می‌توانی چند فایل TTF/OTF را هم‌زمان انتخاب و وارد کنی.</p>
+          <input id="fontFilesInput" type="file" accept=".ttf,.otf,font/ttf,font/otf" multiple>
+          <button id="importFilesButton" type="button"><img class="ui-image-icon" src="assets/ui-icons/upload.png" alt="" aria-hidden="true"> افزودن فایل‌های انتخاب‌شده</button>
+        </div>
+      </div>
+
+      <label class="font-rights-confirm">
+        <input id="fontRightsConfirm" type="checkbox">
+        <span>تأیید می‌کنم حق استفاده از فونت‌هایی را که وارد می‌کنم دارم. فایل‌ها فقط در مرورگر خودم ذخیره می‌شوند و همراه افزونه برای دیگران توزیع نمی‌شوند.</span>
+      </label>
+
+      <div class="font-import-progress" id="fontImportProgress" hidden>
+        <div class="font-progress-label"><span id="fontImportStatus">آماده‌سازی…</span><span id="fontImportPercent">0%</span></div>
+        <progress id="fontImportProgressBar" max="100" value="0"></progress>
+      </div>
+
+      <div class="font-library-toolbar">
+        <label class="font-search-wrap"><img class="ui-image-icon" src="assets/ui-icons/search.png" alt="" aria-hidden="true"><input id="fontSearch" type="search" placeholder="جست‌وجوی نام فونت…" autocomplete="off"></label>
+        <button id="clearFontLibrary" type="button" class="danger-button"><img class="ui-image-icon" src="assets/ui-icons/trash.png" alt="" aria-hidden="true"> حذف همه</button>
+      </div>
+      <div id="fontLibraryList" class="font-library-list"></div>
+      <p class="font-license-note">نکته انتشار عمومی: فایل‌های فونت داخل بسته افزونه قرار نمی‌گیرند. هر کاربر فونت‌هایی را که مجوز استفاده از آن‌ها را دارد، به‌صورت محلی وارد می‌کند. این روش از بازتوزیع ناخواسته فونت‌های دارای حق نشر جلوگیری می‌کند.</p>
+    </section>
+
+    <section class="card info-card">
+      <h2 class="info-title"><img class="ui-image-icon" src="assets/ui-icons/privacy.png" alt="" aria-hidden="true"> How it works</h2>
+      <p>NEXORA RTL detects text blocks containing Persian characters and adjusts only text alignment and bidirectional text handling. It does not change page containers, widths, heights, spacing, Flexbox, or Grid.</p>
+      <p><strong>Keyboard shortcut:</strong> Ctrl + Shift + 1 toggles NEXORA RTL for the current website.</p>
+      <p><strong>Site access:</strong> choose access for the current site or explicitly grant access to all HTTP/HTTPS websites from the extension popup.</p>
+      <p><strong>Privacy:</strong> all processing happens locally in your browser. Page text is never sent to a server.</p>
+    </section>
+
+    <button id="resetButton" type="button"><img class="ui-image-icon" src="assets/ui-icons/reset.png" alt="" aria-hidden="true"> Reset settings</button>
+    <p class="save-status" id="saveStatus" aria-live="polite">Settings are saved automatically.</p>
+  </main>
+  <script src="font-library.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

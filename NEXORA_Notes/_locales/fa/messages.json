@@ -1,0 +1,50 @@
+{
+  "productDescription": {
+    "message": "یادداشت‌ها را روی همین دستگاه بنویسید و مرتب کنید."
+  },
+  "ui_write_and_organize_local_notes": {
+    "message": "یادداشت‌ها را روی همین دستگاه بنویسید و مرتب کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_note_title": {
+    "message": "عنوان یادداشت"
+  },
+  "ui_note_body": {
+    "message": "متن یادداشت"
+  },
+  "ui_write_a_note": {
+    "message": "یادداشت بنویسید…"
+  },
+  "ui_save_note": {
+    "message": "ذخیرهٔ یادداشت"
+  },
+  "ui_new_note": {
+    "message": "یادداشت تازه"
+  },
+  "ui_search_notes": {
+    "message": "جست‌وجوی یادداشت‌ها"
+  },
+  "ui_export_json": {
+    "message": "خروجی JSON"
+  },
+  "ui_clear_search": {
+    "message": "پاک کردن جست‌وجو"
+  },
+  "ui_import_json_backup": {
+    "message": "انتخاب پشتیبان JSON"
+  },
+  "ui_merge_backup": {
+    "message": "ادغام پشتیبان"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

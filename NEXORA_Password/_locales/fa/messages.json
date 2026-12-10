@@ -1,0 +1,86 @@
+{
+  "productDescription": {
+    "message": "گذرواژهٔ تصادفی روی همین دستگاه بسازید. گذرواژه ذخیره نمی‌شود."
+  },
+  "ui_generate_random_passwords_locally_without_storing_them": {
+    "message": "گذرواژهٔ تصادفی روی همین دستگاه بسازید. گذرواژه ذخیره نمی‌شود."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_password_length": {
+    "message": "طول گذرواژه"
+  },
+  "ui_uppercase_letters": {
+    "message": "حروف بزرگ"
+  },
+  "ui_lowercase_letters": {
+    "message": "حروف کوچک"
+  },
+  "ui_numbers": {
+    "message": "رقم‌ها"
+  },
+  "ui_symbols": {
+    "message": "نمادها"
+  },
+  "ui_exclude_similar_characters_0_o_1_l_i": {
+    "message": "حذف نویسه‌های مشابه (مانند 0/O و 1/l/I)"
+  },
+  "ui_generate_password": {
+    "message": "ساخت گذرواژه"
+  },
+  "ui_generated_password": {
+    "message": "گذرواژهٔ ساخته‌شده"
+  },
+  "ui_copy": {
+    "message": "کپی"
+  },
+  "ui_clear": {
+    "message": "پاک کردن"
+  },
+  "ui_generated_locally_using_the_browser_s_cryptographic_random_generator_not_saved_use_a_": {
+    "message": "گذرواژه روی دستگاه با مولد تصادفی رمزنگاری مرورگر ساخته می‌شود. برای نگهداری آن از مدیر گذرواژه استفاده کنید."
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  },
+  "minima": {
+    "message": "شرط‌های گذرواژه"
+  },
+  "minDigits": {
+    "message": "حداقل تعداد رقم"
+  },
+  "minSymbols": {
+    "message": "حداقل تعداد نماد"
+  },
+  "badLength": {
+    "message": "طول گذرواژه باید بین ۱۲ و ۱۲۸ باشد."
+  },
+  "badMinimum": {
+    "message": "حداقل هر گروه فعال باید بین ۱ و ۱۲۸ باشد."
+  },
+  "tooManyRequired": {
+    "message": "مجموع حداقل‌های انتخابی از طول گذرواژه بیشتر است."
+  },
+  "noGroup": {
+    "message": "حداقل یک گروه نویسه انتخاب کنید."
+  },
+  "generatedLocal": {
+    "message": "گذرواژه روی این دستگاه ساخته شد."
+  },
+  "copied": {
+    "message": "کپی شد."
+  },
+  "cleared": {
+    "message": "پاک شد."
+  },
+  "settingsChanged": {
+    "message": "تنظیمات تغییر کرد. یک گذرواژهٔ تازه بسازید."
+  }
+}

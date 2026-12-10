@@ -1,0 +1,41 @@
+{
+  "productDescription": {
+    "message": "روشنایی صفحهٔ فعلی را برای مطالعه در شب تنظیم کنید."
+  },
+  "ui_adjust_the_current_page_for_night_viewing": {
+    "message": "روشنایی صفحهٔ فعلی را برای مطالعه در شب تنظیم کنید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_night_viewing": {
+    "message": "نمای شب"
+  },
+  "ui_checking_current_page": {
+    "message": "در حال بررسی صفحه…"
+  },
+  "ui_brightness": {
+    "message": "روشنایی"
+  },
+  "ui_warmth": {
+    "message": "گرمی رنگ"
+  },
+  "ui_enable_update": {
+    "message": "فعال‌سازی یا به‌روزرسانی"
+  },
+  "ui_restore_page": {
+    "message": "بازگرداندن نمای صفحه"
+  },
+  "ui_applies_only_to_this_page_until_navigation_or_reload_images_and_videos_are_counter_in": {
+    "message": "این تنظیم تا بارگذاری مجدد یا خروج، روی همین صفحه اعمال می‌شود. افزونه در صورت امکان رنگ اصلی تصاویر و ویدئوها را حفظ می‌کند. نتیجه به طراحی سایت بستگی دارد."
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

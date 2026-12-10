@@ -1,0 +1,38 @@
+{
+  "productDescription": {
+    "message": "Count words, characters and reading time locally."
+  },
+  "ui_count_words_characters_and_reading_time_locally": {
+    "message": "Count words, characters and reading time locally."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_text": {
+    "message": "Text"
+  },
+  "ui_paste_or_type_text": {
+    "message": "Paste or type text"
+  },
+  "ui_selected_text": {
+    "message": "Selected text"
+  },
+  "ui_clear": {
+    "message": "Clear"
+  },
+  "ui_reading_speed_words_min": {
+    "message": "Reading speed (words/min)"
+  },
+  "ui_copy_statistics": {
+    "message": "Copy statistics"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

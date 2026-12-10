@@ -1,0 +1,14 @@
+// Independent UI using upstream Rule/Rules logic (MIT).
+import DFWP,{Rule,Rules,originRule} from './dfwp.js';
+const {browser,storage}=DFWP;const $=id=>document.getElementById(id);let url='',site='',rules=[];let paused=false;
+const status=s=>$('status').textContent=s;
+async function save(){await storage.set({rules,paused});render();}
+function render(){const matching=rules.filter(r=>new Rule(r).test(url));$('state').textContent=paused?'Paused globally':matching.length?'Enabled on this page':'Disabled on this page';$('toggle').textContent=matching.length?'Disable matching rules':'Enable on this site';$('toggle').disabled=!site;$('pause').checked=paused;const list=$('rules');list.replaceChildren();for(const r of rules.filter(v=>v.toLowerCase().includes($('filter').value.toLowerCase()))){const li=document.createElement('li');li.textContent=r;const b=document.createElement('button');b.textContent='Remove';b.addEventListener('click',async()=>{rules=rules.filter(v=>v!==r);await save();});li.append(' ',b);list.append(li);}}
+const [tab]=await browser.tabs.query({active:true,currentWindow:true});url=tab?.url||'';try{site=originRule(url);$('host').textContent=new URL(url).hostname;}catch{$('host').textContent='Unsupported page';}
+({rules=[],paused=false}=await storage.get(['rules','paused']));render();
+$('toggle').onclick=async()=>{if(!site)return;const matching=rules.filter(r=>new Rule(r).test(url));if(matching.length){if(!confirm('Remove all rules matching this page? Broad rules can affect other sites.'))return;rules=rules.filter(r=>!matching.includes(r));}else rules=[...new Set([...rules,site])];await save();status('Saved. Reload if a page still intercepts events.');};
+$('pause').onchange=async e=>{paused=e.target.checked;await save();};
+$('add').onclick=async()=>{const v=$('rule').value.trim();if(!v)return;if(v.length>500)return status('Rule exceeds 500 characters');try{new RegExp(v);}catch{status('Invalid regular expression');return;}rules=[...new Set([...rules,v])];await save();$('rule').value='';status('Rule saved');};
+$('export').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify({rules,paused},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='nexora-paste-rules.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+
+$('filter').oninput=render;$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{const f=$('file').files[0];if(!f)return;if(f.size>1000000)throw Error('File exceeds 1 MB');const d=JSON.parse(await f.text());if(!Array.isArray(d.rules)||d.rules.length>500||d.rules.some(r=>typeof r!=='string'||!r.trim()||r.length>500))throw Error('Invalid rules file');for(const r of d.rules)new RegExp(r);if(!confirm(`Merge ${d.rules.length} imported rules?`))return;rules=[...new Set([...rules,...d.rules])];await save();status('Rules imported')}catch(e){status(e.message)}finally{$('file').value=''}};

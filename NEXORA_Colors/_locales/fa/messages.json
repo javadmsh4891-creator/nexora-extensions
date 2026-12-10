@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "پالت رنگ بسازید و کنتراست متن را بسنجید."
+  },
+  "ui_build_palettes_and_check_text_contrast": {
+    "message": "پالت رنگ بسازید و کنتراست متن را بسنجید."
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_foreground": {
+    "message": "رنگ متن"
+  },
+  "ui_background": {
+    "message": "رنگ زمینه"
+  },
+  "ui_sample_text": {
+    "message": "متن نمونه"
+  },
+  "ui_pick_screen_color": {
+    "message": "انتخاب رنگ از صفحه"
+  },
+  "ui_save_color": {
+    "message": "ذخیرهٔ رنگ"
+  },
+  "ui_copy_hex": {
+    "message": "کپی HEX"
+  },
+  "ui_copy_rgb": {
+    "message": "کپی RGB"
+  },
+  "ui_export_palette_json": {
+    "message": "خروجی JSON پالت"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "ماشین‌حساب آفلاین با تاریخچهٔ محلی"
+  },
+  "ui_offline_calculator_with_local_history": {
+    "message": "ماشین‌حساب آفلاین با تاریخچهٔ محلی"
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_expression": {
+    "message": "عبارت"
+  },
+  "ui_calculate": {
+    "message": "محاسبه"
+  },
+  "ui_copy_result": {
+    "message": "کپی نتیجه"
+  },
+  "ui_scientific_functions": {
+    "message": "توابع علمی"
+  },
+  "ui_use_for_powers_and_to_divide_by_100_angles_use_radians": {
+    "message": "برای توان از ^ و برای تقسیم بر ۱۰۰ از ٪ استفاده کنید. زاویه‌ها بر حسب رادیان هستند."
+  },
+  "ui_clear_expression": {
+    "message": "پاک کردن عبارت"
+  },
+  "ui_history": {
+    "message": "تاریخچه"
+  },
+  "ui_clear_history": {
+    "message": "پاک کردن تاریخچه"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}

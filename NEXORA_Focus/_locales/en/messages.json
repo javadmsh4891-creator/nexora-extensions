@@ -1,0 +1,44 @@
+{
+  "productDescription": {
+    "message": "Toggle a distraction-free reading layout on pages with articles."
+  },
+  "ui_make_room_for_the_article": {
+    "message": "Make room for the article."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_theme": {
+    "message": "Theme"
+  },
+  "ui_original_colors": {
+    "message": "Original colors"
+  },
+  "ui_dark": {
+    "message": "Dark"
+  },
+  "ui_article_width": {
+    "message": "Article width"
+  },
+  "ui_text_size": {
+    "message": "Text size"
+  },
+  "ui_line_spacing": {
+    "message": "Line spacing"
+  },
+  "ui_apply_focus": {
+    "message": "Apply focus"
+  },
+  "ui_restore_page": {
+    "message": "Restore page"
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

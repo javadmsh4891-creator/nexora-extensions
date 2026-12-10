@@ -1,0 +1,35 @@
+{
+  "productDescription": {
+    "message": "Explore headings and jump to sections on a page."
+  },
+  "ui_explore_headings_and_jump_to_sections_on_a_page": {
+    "message": "Explore headings and jump to sections on a page."
+  },
+  "ui_change_appearance": {
+    "message": "Change appearance"
+  },
+  "ui_scan_headings": {
+    "message": "Scan headings"
+  },
+  "ui_copy_outline": {
+    "message": "Copy outline"
+  },
+  "ui_filter_headings": {
+    "message": "Filter headings"
+  },
+  "ui_find_heading": {
+    "message": "Find heading"
+  },
+  "ui_works_on_regular_web_pages_click_a_heading_to_scroll_to_it": {
+    "message": "Works on regular web pages. Click a heading to scroll to it."
+  },
+  "theme_system": {
+    "message": "Appearance: system (click to change)"
+  },
+  "theme_light": {
+    "message": "Appearance: light (click to change)"
+  },
+  "theme_dark": {
+    "message": "Appearance: dark (click to change)"
+  }
+}

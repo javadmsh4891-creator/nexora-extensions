@@ -1,0 +1,50 @@
+{
+  "productDescription": {
+    "message": "زبانه‌های پنجرهٔ فعلی را جست‌وجو، انتخاب و گروه‌بندی کنید."
+  },
+  "ui_open_tabs": {
+    "message": "زبانه‌های باز"
+  },
+  "ui_change_appearance": {
+    "message": "تغییر ظاهر"
+  },
+  "ui_search_tabs": {
+    "message": "جست‌وجوی زبانه‌ها"
+  },
+  "ui_search_title_or_url": {
+    "message": "جست‌وجوی عنوان یا نشانی"
+  },
+  "ui_group_results": {
+    "message": "گروه‌بندی نتایج"
+  },
+  "ui_copy_urls": {
+    "message": "کپی نشانی‌ها"
+  },
+  "ui_sort_tabs": {
+    "message": "مرتب‌سازی زبانه‌ها"
+  },
+  "ui_title_a_z": {
+    "message": "ترتیب الفبایی عنوان"
+  },
+  "ui_tab_order": {
+    "message": "ترتیب زبانه‌ها"
+  },
+  "ui_refresh": {
+    "message": "تازه‌سازی"
+  },
+  "ui_close_exact_duplicates": {
+    "message": "بستن زبانه‌های کاملاً تکراری"
+  },
+  "ui_export_list": {
+    "message": "خروجی فهرست"
+  },
+  "theme_system": {
+    "message": "ظاهر: هماهنگ با سیستم (برای تغییر انتخاب کنید)"
+  },
+  "theme_light": {
+    "message": "ظاهر: روشن (برای تغییر انتخاب کنید)"
+  },
+  "theme_dark": {
+    "message": "ظاهر: تیره (برای تغییر انتخاب کنید)"
+  }
+}
