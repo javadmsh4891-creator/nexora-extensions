@@ -1,7 +1,8 @@
 // Recursive descent with an explicit grammar and an allowlist of functions.
 const functions = new Map([
   ['sqrt', Math.sqrt], ['abs', Math.abs], ['ln', Math.log], ['log', Math.log10],
-  ['sin', Math.sin], ['cos', Math.cos], ['tan', Math.tan]
+  ['sin', Math.sin], ['cos', Math.cos], ['tan', Math.tan],
+  ['cbrt', Math.cbrt], ['floor', Math.floor], ['ceil', Math.ceil], ['round', Math.round]
 ]);
 const constants = new Map([['pi', Math.PI], ['e', Math.E]]);
 

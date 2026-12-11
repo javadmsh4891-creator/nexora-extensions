@@ -101,3 +101,76 @@ test('Sessions selective restore preserves order and skips unavailable schemes',
   group.children[2].children[0].checked=true;group.children[0].children[0].checked=true;group.onchange();
   assert.equal(open.disabled,false);await open.onclick();assert.deepEqual(calls,[['https://a.test/','https://c.test/']]);
 });
+
+test('URL removes additional attribution IDs without rewriting surviving query bytes', () => {
+  const raw = 'https://x.test/?GBRAID=a&stay=%2B&wbraid=b&srsltid=c&li_fat_id=d&twclid=e#hash';
+  assert.deepEqual(cleanURL(raw), {
+    url: 'https://x.test/?stay=%2B#hash',
+    removed: ['GBRAID', 'wbraid', 'srsltid', 'li_fat_id', 'twclid']
+  });
+  const signed = 'https://x.test/?twclid=a&sig=b#hash';
+  assert.deepEqual(cleanURL(signed, true), {url:signed, removed:[], protected:true});
+});
+
+test('Calc supports cube root and rounding functions', () => {
+  assert.equal(calculate('cbrt(-27)+floor(-1.2)+ceil(1.2)+round(2.6)'), 0);
+});
+test('Text distinguishes Windows line endings from paragraph breaks', async () => {
+  const {stats} = await import('../NEXORA_Text/logic.js');
+  assert.equal(stats('One\r\nTwo').paragraphs, 1);
+  assert.equal(stats('One\r\nTwo\r\n \t\r\nThree').paragraphs, 2);
+  assert.equal(stats('One\r\rTwo').paragraphs, 2);
+  assert.equal(stats('One\n\nTwo').paragraphs, 2);
+});
+
+test('Units converts added length, mass, data and time units', () => {
+  assert.equal(convert('Length', 1, 'yd', 'ft'), 3);
+  assert.equal(convert('Mass', 1, 't', 'kg'), 1000);
+  assert.equal(convert('Data', 1, 'TB', 'GB'), 1000);
+  assert.equal(convert('Data', 1, 'TiB', 'GiB'), 1024);
+  assert.equal(convert('Time', 1, 'week', 'day'), 7);
+});
+
+test('Concurrent edits and imports preserve committed records and reject conflicts', async () => {
+  const {updateRecords, editRecord} = await import('../shared/backup.js');
+  let rows = [{id:'a', text:'original', done:false}];
+  let pending = Promise.resolve();
+  let fail = false;
+  const previous = [Object.getOwnPropertyDescriptor(globalThis,'navigator'), globalThis.chrome];
+  Object.defineProperty(globalThis,'navigator',{configurable:true,value:{locks:{
+    request(name, callback) {
+      assert.equal(name,'nexora.import.tasks');
+      const run = pending.then(callback);
+      pending = run.catch(() => {});
+      return run;
+    }
+  }}});
+  globalThis.chrome = {storage:{local:{
+    async get() { return {tasks: structuredClone(rows)}; },
+    async set(value) {
+      if (fail) throw Error('Quota exceeded');
+      rows = structuredClone(value.tasks);
+    }
+  }}};
+  const edit = (patch, expected) => updateRecords('tasks', stored => editRecord(stored,'a',patch,expected));
+  try {
+    await Promise.all([
+      edit({text:'edited'},{text:'original'}),
+      mergeBackup('tasks',[{id:'b',text:'imported'}],(row,id)=>({...row,id})),
+      edit({done:true},{done:false})
+    ]);
+    assert.deepEqual(rows,[{id:'a',text:'edited',done:true},{id:'b',text:'imported'}]);
+    await assert.rejects(edit({text:'stale'},{text:'original'}),/changed/);
+    fail = true;
+    await assert.rejects(edit({text:'lost'}),/Quota/);
+    assert.equal(rows[0].text,'edited');
+    fail = false;
+    await updateRecords('tasks', stored => stored.filter(row => row.id !== 'a'));
+    await assert.rejects(edit({text:'resurrected'}),/deleted/);
+  } finally {
+    if (previous[0]) Object.defineProperty(globalThis,'navigator',previous[0]);
+    else delete globalThis.navigator;
+    if (previous[1] === undefined) delete globalThis.chrome;
+    else globalThis.chrome = previous[1];
+  }
+});
